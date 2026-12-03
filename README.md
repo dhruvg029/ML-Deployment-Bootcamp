@@ -55,3 +55,7 @@ uv add -r requirements.txt
 ### 🤖 1) MLOPs for automation and deployment
 
 This part consists of different MLOPs related terminologies and how data science and ML models can be deployed, monitored and automated. These resources are from Udemy's [Complete MLOps Bootcamp With 10+ End To End ML Projects](https://www.udemy.com/course/complete-mlops-bootcamp-with-10-end-to-end-ml-projects/) course by Krish Naik.
+
+| <div align="center">⚡Project / 📂 Concept<img width="175" height="1"/></div> | <div align="center">💡 Description<img width="600" height="1"/></div> |
+| :--- | :--- |
+| **🔦 Flask Tutorial** | Gives an idea for using python to run web applications easily. <br><sub>*Tech:* <kbd>request</kbd> <kbd>Flask</kbd> <kbd>GET, POST, PUT, DELETE</kbd> <kbd>Jinja2 Template</kbd> <kbd>jsonify</kbd> </sub>|
