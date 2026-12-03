@@ -1,2 +1,5 @@
-# MLOPs-AIOPs-Bootcamp
+# MLOPs Repertoire
+
+<img width="637" height="356" alt="image" src="https://github.com/user-attachments/assets/c2d82dfa-2f13-49c8-9d6f-b83c6aec81a5" align = "center"/>
+
 Resources related to deployment of ML and AI Models and learn cloud terminologies.
