@@ -58,4 +58,4 @@ This part consists of different MLOPs related terminologies and how data science
 
 | <div align="center">⚡Project / 📂 Concept<img width="175" height="1"/></div> | <div align="center">💡 Description<img width="600" height="1"/></div> |
 | :--- | :--- |
-| **🔦 Flask Tutorial** | Gives an idea for using python to run web applications easily. <br><sub>*Tech:* <kbd>request</kbd> <kbd>Flask</kbd> <kbd>GET, POST, PUT, DELETE</kbd> <kbd>Jinja2 Template</kbd> <kbd>jsonify</kbd> </sub>|
+| **🔦 Flask Tutorial** | Gives an idea for using python to run web applications easily. <br><sub>*Tech:* <kbd>request</kbd> <kbd>Flask</kbd> <kbd>GET, POST, PUT, DELETE</kbd> <kbd>Jinja2 Template</kbd> <kbd>jsonify</kbd> <kbd>Postman</kbd> </sub>|
