@@ -1,4 +1,4 @@
-# 🎰 MLOPs Repertoire
+# 🎰 ML Deployment Repertoire
 *A curated ledger of MLOPs concepts, frameworks, and cloud terminologies in data science and AI.*
 <div align="center">
   <img width="637" height="356" alt="image" src="https://github.com/user-attachments/assets/c2d82dfa-2f13-49c8-9d6f-b83c6aec81a5" />
@@ -13,3 +13,39 @@
 
 This repository contains implementations of ML Operations required for deployment of data science and AI concepts, following courses by [Krish Naik](https://www.krishnaik.in/) on Udemy. It serves as a personal learning ledger and reference guide, and it will be updated continuously as new tools and frameworks emerge. I have added some of my own comments and code, so the files may vary. **Feel free to star it if you find it useful!** ⭐ 
 
+---
+
+## ⚙️ Requirements & Setup
+
+To explore these projects, you need a solid understanding of Python and an enthusiasm for Generative AI terminology. 
+
+**Environment Setup:**
+It is highly recommended to use an isolated virtual environment. You can use conda through installation of [Anaconda Navigator](https://www.anaconda.com/download) but recently `uv` has been in great demand as well. You can install uv package on your local desktop using the command `pip install uv` and you are all set!
+
+**Using Conda:**
+```bash
+## Clone the repository
+git clone "https://github.com/your-username/GenerativeAI-Bootcamp.git"
+cd GenerativeAI-Bootcamp
+
+## Create and activate a virtual environment (Python 3.11.x or 3.12.x)
+conda create -n venv python=3.11.x
+conda activate venv
+
+## Install the dependencies
+pip install -r requirements.txt
+```
+
+**Using uv:**
+```bash
+## Clone the repository
+git clone "https://github.com/your-username/GenerativeAI-Bootcamp.git"
+cd GenerativeAI-Bootcamp
+
+## Create and activate a virtual environment (Python 3.11.x or 3.12.x)
+uv venv
+.venv\Scripts\activate
+
+## Install the dependencies
+uv add -r requirements.txt
+```
