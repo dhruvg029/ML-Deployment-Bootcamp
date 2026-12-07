@@ -4,3 +4,10 @@ numpy
 matplotlib
 seaborn
 ipykernel
+mlflow
+scikit-learn
+keras
+tensorflow
+hyperopt
+dvc
+dagshub
