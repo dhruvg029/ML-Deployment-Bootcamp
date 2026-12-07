@@ -62,6 +62,12 @@ This part consists of different MLOPs related terminologies and how data science
 | **⏳ MLFLow** | Helps in tracking, visualizing, and comparing models in an efficient way. <br><sub>*Tech:* <kbd>mlflow</kbd> <kbd>log_metric</kbd> <kbd>log_param</kbd> <kbd>set_experiment</kbd> <kbd>register_model</kbd> </sub>|
 | **📈 DVC and DAGsHub** | Helps in tracking different versions of data remotely with GitHub. <br><sub>*Tech:* <kbd>dvc init</kbd> <kbd>dvc add</kbd> <kbd>dvc checkout</kbd> <kbd>dvc pull</kbd> <kbd>dvc remote</kbd> </sub>|
 
-### 🤖 2) MLOPs End-to-End Projects
+---
+
+### 📽️ 2) MLOPs End-to-End Projects
 
 This part is an extension of the MLOPs related terminologies, where end-to-end projects are implemented from scratch using various MLOPs tools and frameworks. These projects are from the same course; [Complete MLOps Bootcamp With 10+ End To End ML Projects](https://www.udemy.com/course/complete-mlops-bootcamp-with-10-end-to-end-ml-projects/) course by Krish Naik.
+
+| <div align="center">⚡Project / 📂 Concept<img width="175" height="1"/></div> | <div align="center">💡 Description<img width="600" height="1"/></div> |
+| :--- | :--- |
+| **🫙 Machine Learning Pipeline** | An end-to-end ML project using MLFLow, DVC and DAGsHub. <br><sub>*Tech:* <kbd>RandomForestClassifier</kbd> <kbd>mlflow</kbd> <kbd>dvc push</kbd> <kbd>DAGsHub</kbd> <kbd>DVC stages</kbd> <kbd>yaml files</kbd> </sub>|
