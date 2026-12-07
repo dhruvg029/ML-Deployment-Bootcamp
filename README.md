@@ -61,3 +61,7 @@ This part consists of different MLOPs related terminologies and how data science
 | **🔦 Flask Tutorial** | Gives an idea for using python to run web applications easily. <br><sub>*Tech:* <kbd>request</kbd> <kbd>Flask</kbd> <kbd>GET, POST, PUT, DELETE</kbd> <kbd>Jinja2 Template</kbd> <kbd>jsonify</kbd> <kbd>Postman</kbd> </sub>|
 | **⏳ MLFLow** | Helps in tracking, visualizing, and comparing models in an efficient way. <br><sub>*Tech:* <kbd>mlflow</kbd> <kbd>log_metric</kbd> <kbd>log_param</kbd> <kbd>set_experiment</kbd> <kbd>register_model</kbd> </sub>|
 | **📈 DVC and DAGsHub** | Helps in tracking different versions of data remotely with GitHub. <br><sub>*Tech:* <kbd>dvc init</kbd> <kbd>dvc add</kbd> <kbd>dvc checkout</kbd> <kbd>dvc pull</kbd> <kbd>dvc remote</kbd> </sub>|
+
+### 🤖 2) MLOPs End-to-End Projects
+
+This part is an extension of the MLOPs related terminologies, where end-to-end projects are implemented from scratch. These projects are from the same course; [Complete MLOps Bootcamp With 10+ End To End ML Projects](https://www.udemy.com/course/complete-mlops-bootcamp-with-10-end-to-end-ml-projects/) course by Krish Naik.
