@@ -1,7 +1,10 @@
 ### Project: Data Pipeline with DVC and MLflow for Machine Learning
+
 This project demonstrates how to build an end-to-end machine learning pipeline using DVC (Data Version Control) for data and model versioning, and MLflow for experiment tracking. The pipeline focuses on training a Random Forest Classifier on the Pima Indians Diabetes Dataset, with clear stages for data preprocessing, model training, and evaluation.
 
-Key Features of the Project:
+---
+
+### Key Features:
 Data Version Control (DVC):
 
 DVC is used to track and version the dataset, models, and pipeline stages, ensuring reproducibility across different environments.
@@ -39,6 +42,8 @@ DVC: For version control of data, models, and pipeline stages.
 MLflow: For logging and tracking experiments, metrics, and model artifacts.
 Scikit-learn: For building and training the Random Forest Classifier.
 This project demonstrates how to manage the lifecycle of a machine learning project, ensuring that data, code, models, and experiments are all tracked, versioned, and reproducible.
+
+---
 
 ### For Adding Stages
 
