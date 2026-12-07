@@ -64,4 +64,4 @@ This part consists of different MLOPs related terminologies and how data science
 
 ### 🤖 2) MLOPs End-to-End Projects
 
-This part is an extension of the MLOPs related terminologies, where end-to-end projects are implemented from scratch. These projects are from the same course; [Complete MLOps Bootcamp With 10+ End To End ML Projects](https://www.udemy.com/course/complete-mlops-bootcamp-with-10-end-to-end-ml-projects/) course by Krish Naik.
+This part is an extension of the MLOPs related terminologies, where end-to-end projects are implemented from scratch using various MLOPs tools and frameworks. These projects are from the same course; [Complete MLOps Bootcamp With 10+ End To End ML Projects](https://www.udemy.com/course/complete-mlops-bootcamp-with-10-end-to-end-ml-projects/) course by Krish Naik.
