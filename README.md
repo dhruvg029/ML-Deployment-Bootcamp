@@ -71,3 +71,4 @@ This part is an extension of the MLOPs related terminologies, where end-to-end p
 | <div align="center">⚡Project / 📂 Concept<img width="175" height="1"/></div> | <div align="center">💡 Description<img width="600" height="1"/></div> |
 | :--- | :--- |
 | **🫙 Machine Learning Pipeline** | An end-to-end ML project using MLFLow, DVC and DAGsHub. <br><sub>*Tech:* <kbd>RandomForestClassifier</kbd> <kbd>mlflow</kbd> <kbd>dvc push</kbd> <kbd>DAGsHub</kbd> <kbd>DVC stages</kbd> <kbd>yaml files</kbd> </sub>|
+| **🫙 MLFLow with AWS Project** | Gives a foundation of how to integrate MLFLow with AWS Cloud. <br><sub>*Tech:* <kbd>AWS S3</kbd> <kbd>AWS EC2</kbd> <kbd>MLFlow</kbd> <kbd>ElasticNet</kbd> <kbd>IAM User</kbd> </sub>|
