@@ -1,12 +1,14 @@
-### MLFLOW On AWS
+## MLFLOW On AWS
 
-## MLflow on AWS Setup:
+### MLFlow on AWS Setup:
 
+Steps to follow:
 1. Login to AWS console.
-2. Create IAM user with AdministratorAccess
+2. Create IAM user with Administrator Access
 3. Export the credentials in your AWS CLI by running "aws configure"
-4. Create a s3 bucket
-5. Create EC2 machine (Ubuntu) & add Security groups 5000 port
+4. Create an s3 bucket
+5. Create EC2 machine (Ubuntu) and add security groups 5000 port
+---
 
 Run the following command on EC2 machine
 ```bash
@@ -14,8 +16,10 @@ sudo apt update
 sudo apt install python3-pip
 sudo apt install pipenv
 sudo apt install virtualenv
+
 mkdir mlflow
 cd mlflow
+
 pipenv install mlflow
 pipenv install awscli
 pipenv install boto3
