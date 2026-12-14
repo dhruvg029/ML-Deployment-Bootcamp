@@ -10,4 +10,5 @@ keras
 tensorflow
 hyperopt
 dvc
+apache-airflow
 dagshub
