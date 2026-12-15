@@ -73,3 +73,4 @@ This part is an extension of the MLOPs related terminologies, where end-to-end p
 | :--- | :--- |
 | **🫙 Machine Learning Pipeline** | An end-to-end ML project using MLFLow, DVC and DAGsHub. <br><sub>*Tech:* <kbd>RandomForestClassifier</kbd> <kbd>mlflow</kbd> <kbd>dvc push</kbd> <kbd>DAGsHub</kbd> <kbd>DVC stages</kbd> <kbd>yaml files</kbd> </sub>|
 | **☁️ MLFLow with AWS Project** | Gives a foundation of how to integrate MLFLow with AWS Cloud. <br><sub>*Tech:* <kbd>AWS S3</kbd> <kbd>AWS EC2</kbd> <kbd>MLFlow</kbd> <kbd>ElasticNet</kbd> <kbd>IAM User</kbd> </sub>|
+| **🍃 ETL Pipeline with Airflow** | Makes an end-to-end pipeline using Astro and AWS Cloud with Airflow. <br><sub>*Tech:* <kbd>AWS EC2</kbd> <kbd>airflow</kbd> <kbd>AWS RDS</kbd> <kbd>Astro Cloud</kbd> </sub>|
