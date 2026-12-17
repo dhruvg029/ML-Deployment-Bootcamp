@@ -63,7 +63,7 @@ This part consists of different MLOPs related terminologies and how data science
 | **📈 DVC and DAGsHub** | Helps in tracking different versions of data remotely with GitHub. <br><sub>*Tech:* <kbd>dvc init</kbd> <kbd>dvc add</kbd> <kbd>dvc checkout</kbd> <kbd>dvc pull</kbd> <kbd>dvc remote</kbd> </sub>|
 | **🐋 Dockers** | A basic idea of deploying web applications with Dockers. <br><sub>*Tech:* <kbd>dockerhub</kbd> <kbd>docker image</kbd> <kbd>docker push</kbd> <kbd>docker pull</kbd> <kbd>docker compose</kbd> </sub>|
 | **🛬 AirFlow** | Tells about automating ETL pipeline through orchestrating tasks. <br><sub>*Tech:* <kbd>apache-airflow</kbd> <kbd>Astro CLI</kbd> <kbd>PythonOperator</kbd> <kbd>DAG</kbd> <kbd>@task</kbd> </sub>|
-| **🐱 GitHub Actions** | Helps in automating workflows efficiently and deployment through GitHub itself. <br><sub>*Tech:* <kbd>workflows</kbd> <kbd>github</kbd> <kbd>git</kbd> <kbd>events</kbd> <kbd>jobs</kbd> </sub>|
+| **🐱 GitHub Actions** | Helps in automating deployments through GitHub itself. <br><sub>*Tech:* <kbd>workflows</kbd> <kbd>github</kbd> <kbd>git</kbd> <kbd>events</kbd> <kbd>jobs</kbd> </sub>|
 ---
 
 ### 📽️ 2) MLOPs End-to-End Projects
