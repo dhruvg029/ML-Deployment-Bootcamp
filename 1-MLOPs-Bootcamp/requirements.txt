@@ -1,7 +1,10 @@
 flask
+Flask-Cors
 pandas
 numpy
 matplotlib
+python-box
+pyYAML
 seaborn
 ipykernel
 mlflow
@@ -10,5 +13,11 @@ keras
 tensorflow
 hyperopt
 dvc
-apache-airflow
+dvc-s3
 dagshub
+boto3
+apache-airflow
+pytest
+notebook
+ensure
+tqdm
