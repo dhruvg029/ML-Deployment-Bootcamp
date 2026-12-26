@@ -1,0 +1,22 @@
+from src.textSummarizer.config.configuration import ConfigurationManager
+from src.textSummarizer.components.data_ingestion import DataIngestion
+from src.textSummarizer.logging import logger
+
+class DataIngestionTrainingPipeline:
+    def __init__(self):
+        pass
+    
+    def initiate_data_ingestion(self):
+        """
+        Function to initiate the data ingestion stage
+        """
+        ## Fetch the config
+        config = ConfigurationManager()
+        data_ingestion_config = config.get_data_ingestion_config()
+        
+        ## Initiate the data ingestion
+        data_ingestion = DataIngestion(config = data_ingestion_config)
+
+        ## Download and extract the data
+        data_ingestion.download_file()
+        data_ingestion.extract_zip_file()
