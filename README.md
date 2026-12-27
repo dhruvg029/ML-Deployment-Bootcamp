@@ -80,3 +80,4 @@ This part is an extension of the MLOPs related terminologies, where end-to-end p
 | **🛜 Network Security System** | An end-to-end DS project with deployment through FastAPI. <br><sub>*Tech:* <kbd>DAGsHub</kbd> <kbd>mlflow</kbd> <kbd>github</kbd> <kbd>AWS ECR</kbd> <kbd>AWS EC2</kbd> <kbd>FastAPI</kbd> </sub>|
 | **☁️ AWS-Azure DS Project** | An DS project with multiple deployments through Flask. <br><sub>*Tech:* <kbd>AWS Beanstalk</kbd> <kbd>AWS ECR</kbd> <kbd>AWS EC2</kbd> <kbd>github-actions</kbd> <kbd>Azure Registry</kbd> <kbd>docker</kbd> </sub>|
 | **💬 Text Summarization** | A project using NLP and Huggingface models. <br><sub>*Tech:* <kbd>huggingface</kbd> <kbd>data science</kbd> <kbd>tokenizer</kbd> <kbd>FastAPI</kbd></sub>|
+| **🏹 AWS Sagemaker** | Deploying and train a model in AWS Sagemaker. <br><sub>*Tech:* <kbd>sagemaker</kbd> <kbd>boto3</kbd> <kbd>IAM User</kbd> <kbd>S3 bucket</kbd> <kbd>Entrypoint / Endpoint</kbd></sub>|
