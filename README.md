@@ -82,8 +82,10 @@ This part is an extension of the MLOPs related terminologies, where end-to-end p
 | **☁️ AWS-Azure DS Project** | An DS project with multiple deployments through Flask. <br><sub>*Tech:* <kbd>AWS Beanstalk</kbd> <kbd>AWS ECR</kbd> <kbd>AWS EC2</kbd> <kbd>github-actions</kbd> <kbd>Azure Registry</kbd> <kbd>docker</kbd> </sub>|
 | **💬 Text Summarization** | A project using NLP and Huggingface models. <br><sub>*Tech:* <kbd>huggingface</kbd> <kbd>data science</kbd> <kbd>tokenizer</kbd> <kbd>FastAPI</kbd></sub>|
 | **🏹 AWS Sagemaker** | Deploying and train a model in AWS Sagemaker. <br><sub>*Tech:* <kbd>sagemaker</kbd> <kbd>boto3</kbd> <kbd>IAM User</kbd> <kbd>S3 bucket</kbd> <kbd>Entrypoint / Endpoint</kbd></sub>|
-
-### 📽️ 4) LLMOPs End-to-End Projects
+---
+### 😶‍🌫️ 3) LLMOPs for GenAI deployment
+---
+### 🐎 4) LLMOPs End-to-End Projects
 
 This part is also an extension of the MLOPs related terminologies, but with respect to Generative AI applications and their deployments in cloud. These projects are from courses [Complete MLOps Bootcamp With 10+ End To End ML Projects](https://www.udemy.com/course/complete-mlops-bootcamp-with-10-end-to-end-ml-projects/) and [LLMOps And AIOps Bootcamp With 8 End To End Projects
 ](https://www.udemy.com/course/llmops-and-aiops-bootcamp-with-9-end-to-end-projects/) course as well by Krish Naik.
