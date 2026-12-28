@@ -85,7 +85,7 @@ This part is an extension of the MLOPs related terminologies, where end-to-end p
 
 ### 📽️ 4) LLMOPs End-to-End Projects
 
-This part is also an extension of the MLOPs related terminologies, but with respect to Generative AI applications and their deployments in cloud. These projects are from the same course; [Complete MLOps Bootcamp With 10+ End To End ML Projects](https://www.udemy.com/course/complete-mlops-bootcamp-with-10-end-to-end-ml-projects/) and will be extended in [LLMOps And AIOps Bootcamp With 8 End To End Projects
+This part is also an extension of the MLOPs related terminologies, but with respect to Generative AI applications and their deployments in cloud. These projects are from courses [Complete MLOps Bootcamp With 10+ End To End ML Projects](https://www.udemy.com/course/complete-mlops-bootcamp-with-10-end-to-end-ml-projects/) and [LLMOps And AIOps Bootcamp With 8 End To End Projects
 ](https://www.udemy.com/course/llmops-and-aiops-bootcamp-with-9-end-to-end-projects/) course as well by Krish Naik.
 
 | <div align="center">⚡Project / 📂 Concept<img width="175" height="1"/></div> | <div align="center">💡 Description<img width="600" height="1"/></div> |
