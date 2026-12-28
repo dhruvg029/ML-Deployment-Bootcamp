@@ -1,1 +1,0 @@
-# Blog Generation using Amazon Bedrock and AWS Lambda
